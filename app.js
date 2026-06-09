@@ -1,5 +1,5 @@
 function getMessage() {
-    return "Hello from Jenkins CI/CD Pipeline - v2";
+    return "Hello from Jenkins CI/CD Pipeline - v3";
 }
 
 module.exports = getMessage;
